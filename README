@@ -1,0 +1,2 @@
+To create the Debian packages of TupiTube, run this command:
+sudo ./quirinux.sh
